@@ -1,0 +1,46 @@
+<div class="container">
+  <form action="#" (ngSubmit)="Register(form)">
+    <h2>Registration-form</h2>
+    <div class="input-field">
+      <input type="file" id="image" name="image" (change)="onFileSelected($event)">
+      <label for="image">Upload Image:</label>
+    </div>
+
+
+    <div class="input-field">
+      <input type="text" required [(ngModel)]="register.fname" name="fname" />
+      <label>Enter First Name</label>
+    </div>
+    <div class="input-field">
+      <input type="text" required [(ngModel)]="register.lname" name="lname" />
+      <label>Enter Last Name</label>
+    </div>
+    <div class="input-field">
+      <input type="email" required [(ngModel)]="register.email" name="email" />
+      <label>Enter email</label>
+    </div>
+    <div class="input-field">
+      <input type="password" required [(ngModel)]="register.password" name="password"/>
+      <label>Enter password</label>
+    </div>
+    <div class="input-field">
+      <input type="password" required [(ngModel)]="register.cpassword" name="cpassword"/>
+      <label>Enter confirm password</label>
+    </div>
+    <div class="forget">
+      <label for="Save-login">
+        <input type="checkbox"  />
+        <p>Save login information</p>
+      </label>
+      <!-- <a href="#">Forgot password?</a>  (click)="isDone(id)" [checked]="item.isComplete" -->
+    </div>
+    <button type="submit">Register</button>
+    <div class="Create-account">
+      <p>Already have an account ?. <a href="#" >Login</a></p>
+    </div>
+  </form>
+</div>
+
+
+
+

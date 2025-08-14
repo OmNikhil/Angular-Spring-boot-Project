@@ -1,0 +1,23 @@
+
+<div class="container">
+<h2>Add Todo Post</h2>
+<form (ngSubmit)="submit(ref)" #ref="ngForm">
+    
+    <div class="form-group">
+    <label for="profilePic">Upload Profile Picture:</label>
+    <input type="file" id="profilePic" name="profilePic" accept="image/*"  (change)="fileChange($event)">
+    </div>
+
+    <div class="form-group">
+    <label for="title">Todo Title:</label>
+    <input type="text" id="title" name="title" placeholder="Enter todo title" required ngModel>
+    </div>
+
+    <div class="form-group">
+    <label for="description">Description:</label>
+    <textarea id="description" name="description" placeholder="Enter description" required ngModel></textarea>
+    </div>
+
+    <button type="submit" [disabled]="!ref.valid">Add Post</button>
+</form>
+</div>

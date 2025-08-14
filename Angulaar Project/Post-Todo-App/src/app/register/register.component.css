@@ -1,0 +1,135 @@
+/* Basic Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Container styling */
+.container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #f0f2f5;
+  padding: 20px;
+}
+
+/* Form box */
+form {
+  background: #fff;
+  padding: 40px 30px;
+  border-radius: 10px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 400px;
+}
+
+/* Form Heading */
+form h2 {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #333;
+}
+
+/* Input Field Wrapper */
+.input-field {
+  position: relative;
+  margin-bottom: 25px;
+}
+
+/* Input Box */
+.input-field input {
+  width: 100%;
+  padding: 12px 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  outline: none;
+  font-size: 16px;
+  transition: border-color 0.3s;
+}
+
+/* Floating Label */
+.input-field label {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  color: #999;
+  font-size: 16px;
+  pointer-events: none;
+  transition: 0.3s ease;
+}
+
+/* Move label up when input is focused or filled */
+.input-field input:focus + label,
+.input-field input:valid + label {
+  top: -8px;
+  left: 8px;
+  font-size: 12px;
+  background: #fff;
+  padding: 0 5px;
+  color: #007bff;
+}
+
+/* Save login and forgot password section */
+.forget {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.forget label {
+  display: flex;
+  align-items: center;
+  font-size: 14px;
+  color: #333;
+}
+
+.forget input[type="checkbox"] {
+  margin-right: 8px;
+}
+
+.forget a {
+  color: #007bff;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.forget a:hover {
+  text-decoration: underline;
+}
+
+/* Login Button */
+button {
+  width: 100%;
+  padding: 12px;
+  background-color: #007bff;
+  border: none;
+  color: #fff;
+  font-size: 16px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+button:hover {
+  background-color: #0056b3;
+}
+
+/* Create account link */
+.Create-account {
+  margin-top: 20px;
+  text-align: center;
+  font-size: 14px;
+}
+
+.Create-account a {
+  color: #007bff;
+  text-decoration: none;
+}
+
+.Create-account a:hover {
+  text-decoration: underline;
+}

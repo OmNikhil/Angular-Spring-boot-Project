@@ -1,0 +1,22 @@
+<div class="container mt-4">
+  <div class="nav sidebar">
+    <ul class="list-group">
+      <li class="list-group-item active">Dashboard</li>
+      <li class="list-group-item">
+        <a routerLink="/User/dashboard/upload-post">Add Post</a>
+      </li>
+      <li class="list-group-item">
+        <a routerLink="/User/dashboard/viewpost">View Post</a>
+      </li>
+      <li class="list-group-item">
+        <a routerLink="/homes">Settings</a> <!-- Update this if needed -->
+      </li>
+      <li class="list-group-item">
+        <button type="submit" (click)="onLogout()">LogOut</button>
+      </li>
+    </ul>
+  </div>
+  <div class="main-content">
+    <router-outlet></router-outlet>
+  </div>
+</div>

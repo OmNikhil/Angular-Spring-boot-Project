@@ -1,0 +1,53 @@
+<div class="body">
+  <ul class="post-list">
+    <li class="post-card" *ngFor="let item of postList; index as i">
+      <div class="card-header d-flex align-items-center text-muted">
+        <img src="assets/default-profile.png" class="rounded-circle me-3" width="40" height="40" alt="username">
+        <strong>{{ item.username }}</strong>
+      </div>
+
+      <img [src]="item.imageUrl" class="card-img-top" alt="Post Image">
+
+      <div class="post-content">
+        <div class="text">
+          <div>
+            <button (click)="likePost(item.id)" class="">likes</button>
+            <p>{{ item.likes}}</p>
+          </div>
+          
+          <p class="card-text text-muted"><strong>{{ item.comments }}</strong> comments</p>
+        </div>
+        <p class="card-text text-muted"><strong>{{ item.description }}</strong></p>
+      </div>
+    </li>
+  </ul>
+</div>
+
+
+<!-- 
+<div class="body">
+  <ul class="post-list">
+    <li class="post-card" *ngFor="let item of postList; index as i">
+      
+      <div class="card-header d-flex align-items-center text-muted">
+        <img src="assets/default-profile.png" class="rounded-circle me-3" width="40" height="40" alt="Profile">
+        <strong>{{ item.username }}</strong>
+      </div>
+
+      <img *ngIf="item.imageUrl" [src]="item.imageUrl" class="card-img-top" alt="Post Image">
+
+      <div class="post-content">
+        <div class="d-flex align-items-center">
+          <button (click)="likePost(item.id)" class="btn btn-outline-primary me-2">Like</button>
+          <p class="mb-0">{{ item.likes || 0 }} likes</p>
+        </div>
+        
+        <p class="card-text text-muted"><strong>{{ item.comments || 0 }}</strong> comments</p>
+        <p class="card-text">{{ item.description }}</p>
+      </div>
+    </li>
+  </ul>
+</div> -->
+
+
+

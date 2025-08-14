@@ -1,0 +1,28 @@
+<div class="main-all">
+  <div class="container">
+  <form action="#" (ngSubmit)="onSubmit(loginForm)" #loginForm="ngForm">
+    <h2>Login-form</h2>
+    <div class="input-field">
+      <input type="email" id="email" name="email" required ngModel/>
+      <label>Enter email</label>
+    </div>
+    <div class="input-field">
+      <input type="password" id="password" name="password" required ngModel/>
+      <label>Enter password</label>
+    </div>
+    <div class="forget">
+      <label for="Save-login">
+        <input type="checkbox" id="Save-login" />
+        <p>Save login information</p>
+      </label>
+      <a href="#">Forgot password?</a>
+    </div>
+    <button type="submit" [disabled]="loginForm.invalid">Login</button>
+    <div class="Create-account">
+      <p>Don't have an account? <a routerLink="/Guest/signup">SignUp</a></p>
+    </div>
+  </form>
+</div>
+
+
+</div>

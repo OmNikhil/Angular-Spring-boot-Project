@@ -1,0 +1,35 @@
+<div class="form-container">
+    <h2>Registration Form</h2>
+    <form (ngSubmit)="onSubmit(ref)" #ref="ngForm">
+
+      <div class="form-group">
+        <label for="fullname">Full Name:</label>
+        <input type="text" id="fullname" name="fullname" required ngModel>
+      </div>
+
+      <div class="form-group">
+        <label for="username">Username:</label>
+        <input type="text" id="username" name="username" required ngModel>
+      </div>
+
+      <div class="form-group">
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required ngModel>
+      </div>
+
+      <div class="form-group">
+        <label for="password">Password:</label>
+        <input type="password" id="password" name="password" required ngModel>
+      </div>
+
+      <div class="form-group">
+        <label for="confirmpassword">Confirm Password:</label>
+        <input type="password" id="confirmpassword" name="confirmpassword" required ngModel>
+      </div>
+
+      <div class="form-group">
+        <button type="submit" [disabled]="!ref.valid">Register</button>
+      </div>
+
+    </form>
+  </div>

@@ -1,0 +1,15 @@
+<div class="container">
+  <div class="header">
+    <h2 class="logo">Dashboard</h2>
+    <nav class="navigation">
+    
+        <a href="" [routerLink]="['/addpost']">Add Post</a>
+        <a href="" [routerLink]="['/viewpost']">View Post</a>  
+        <button class="btnLogin-popup" type="submit" (click)="submit()">LogOut</button>
+    </nav>
+</div>
+</div>
+
+<div class="main">
+    <router-outlet></router-outlet>
+</div>

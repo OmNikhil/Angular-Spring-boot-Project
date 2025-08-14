@@ -1,0 +1,15 @@
+  <div class="form-container">
+    <form (ngSubmit)="onSubmit(postForm)" #postForm="ngForm">
+      <label for="image">Upload Image:</label>
+      <input type="file" id="image" name="image" (change)="onFileSelected($event)">
+
+      <label for="title">Title:</label>
+      <input type="text" id="title" name="title" [(ngModel)]="title">
+
+      <label for="description">Description:</label>
+      <textarea id="description" name="description"  [(ngModel)]="description"></textarea>
+
+      <!-- <button type="submit" routerLink="/page2">Post</button> -->
+       <button type="submit">Post</button>
+    </form>
+  </div>
